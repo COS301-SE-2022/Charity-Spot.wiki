@@ -62,7 +62,7 @@
 * OrgName - Name of the Organisation
 * NGONum - NGO number for certified NGO's
 * Description - Description of Organisation
-* Adress ID - ID of Address stored in Address table
+* AdressLink - Link to Address as given by Google Map API
 
 ## Rating table
 * OrgID - UserID of Org that is receiving a rating
