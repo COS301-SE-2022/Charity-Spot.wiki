@@ -99,7 +99,8 @@
 * NGONum - NGO number for certified NGO's
 * Description - Description of Organisation
 * Adress ID - ID of Address stored in Address table
-* Profile Picture -  
+* Profile Picture -  Picture for Org. Stored as Base64
+* DateCreated - When the Org signed up for the site
 
 ## Rating table
 * OrgID - UserID of Org that is receiving a rating
@@ -114,8 +115,23 @@
 * City - City of Address
 * Province - Province of Address
 
-## Item table
+## DonoItem table
 * ItemName - Name of Item
 * OrgID - UserID of Org that has this item
-* Description - Short Description of Item
 * Quantity - Amount of Item currently in the Organisation's inventory
+* Description - Short Description of Item
+* Quality - The quality of Item (New, Used)
+* Type - The Type of Item (Food, Clothes)
+* DonoDate - Date of Donation
+* DonoLoc - Location of Donation
+
+## Delivery table
+* DeliveryID - Unique ID for delivery
+* ItemID - ItemID of Item that has this item
+* OrgID - UserID of Org that has this item
+* Quantity - Amount of Item currently in the Organisation's inventory
+* Description - Short Description of Item
+* Quality - The quality of Item (New, Used)
+* Type - The Type of Item (Food, Clothes)
+* DonoDate - Date of Donation
+* DonoLoc - Location of Donation
