@@ -1,5 +1,3 @@
-<details>
- <summary>Version 1</summary>
 # Version 1
 ![image](https://user-images.githubusercontent.com/89019689/167650292-d9c9bc47-46ca-4570-b0b1-a301f358b295.png)
 
@@ -20,7 +18,6 @@
 * ClientID - UserID of Client giving the rating
 * Rating - Numeric rating
 * Comment - Comment left by Client about Organisation in review
-</details>
 
 # Version 2
 ![image](https://user-images.githubusercontent.com/89019689/167649195-03f62138-99f5-44a2-b795-63635ba9e2dd.png)
